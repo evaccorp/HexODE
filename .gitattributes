@@ -1,0 +1,9 @@
+# SHA256SUMS.txt files hash the exact LF bytes of the CSV, JSON, TeX and log
+# files they list, and the shell tools use bash. Keep text files LF on every
+# platform so Windows checkouts (core.autocrlf=true) verify and run.
+* text=auto eol=lf
+
+*.bin binary
+*.s6dt binary
+*.pdf binary
+*.png binary
